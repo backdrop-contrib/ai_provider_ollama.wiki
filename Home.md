@@ -1,3 +1,5 @@
+## AI Provider Ollama
+
 Connect Backdrop’s AI features to an Ollama server you run. A locally installed model can process requests on your own hardware. Use it for chat, text generation, and search embeddings. Some models also support image input, tool calling, or typed decisions.
 
 ## Set up
